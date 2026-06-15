@@ -4,7 +4,7 @@
 
 ## 1. Team Metadata
 - [GROUP_NAME]: A2
-- [REPO_URL]: https://github.com/kag2002/TrackAndMonitorSystem
+- [REPO_URL]: https://github.com/kag2002/2A202600726-LeThienKhang-Day13
 - [MEMBERS]:
   - Member A: Lê Thiên Khang (2A202600726) | Role: All roles (Logging, PII, Tracing, SLO, Alerts, Dashboard, Report & Demo)
 
